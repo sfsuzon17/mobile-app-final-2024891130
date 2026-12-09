@@ -1,30 +1,28 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:recipe_explorer/main.dart';
+import 'package:recipe_explorer/models/meal.dart';
 
+// A small test for Meal.fromJson. Run it with: flutter test
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('Meal.fromJson keeps only the non-empty ingredients', () {
+    final json = {
+      'idMeal': '52772',
+      'strMeal': 'Teriyaki Chicken Casserole',
+      'strCategory': 'Chicken',
+      'strArea': 'Japanese',
+      'strIngredient1': 'soy sauce',
+      'strMeasure1': '3/4 cup',
+      'strIngredient2': 'water',
+      'strMeasure2': '1/2 cup',
+      'strIngredient3': '',
+      'strMeasure3': '',
+      'strIngredient4': null,
+    };
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    final meal = Meal.fromJson(json);
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(meal.name, 'Teriyaki Chicken Casserole');
+    expect(meal.area, 'Japanese');
+    expect(meal.ingredients, ['3/4 cup soy sauce', '1/2 cup water']);
   });
 }
