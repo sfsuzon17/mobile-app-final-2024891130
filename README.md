@@ -1,4 +1,4 @@
-# Recipe Explorer <!-- PERSONALIZE: your app name -->
+# Farid's Kitchen
 
 A Flutter app to browse recipes by category, search for meals, read the full
 recipe, and save favorites on the device. Recipe data comes from
@@ -12,7 +12,7 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 |---|---|
 | Name | Farid Sheikh |
 | Student ID | 2024891130 |
-| App name | Recipe Explorer |
+| App name | Farid's Kitchen |
 | Flutter version | Flutter 3.47.4 • channel stable • https://github.com/flutter/flutter.git |
 
 ## Features

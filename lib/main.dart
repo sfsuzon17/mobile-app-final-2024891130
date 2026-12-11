@@ -6,7 +6,7 @@ import 'screens/search_screen.dart';
 
 // PERSONALIZE: app name. It is shown in the app bar.
 // (The name under the launcher icon is set in AndroidManifest.xml.)
-const String appName = 'Recipe Explorer';
+const String appName = "Farid's Kitchen";
 
 // PERSONALIZE: main color. The whole theme is built from it.
 const Color mainColor = Colors.deepOrange;
