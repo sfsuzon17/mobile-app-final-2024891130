@@ -13,7 +13,7 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 | Name | Farid Sheikh |
 | Student ID | 2024891130 |
 | App name | Recipe Explorer |
-| Flutter version | Flutter 3.x.x • channel stable • ... <!-- paste the first line of `flutter --version` --> |
+| Flutter version | Flutter 3.47.4 • channel stable • https://github.com/flutter/flutter.git |
 
 ## Features
 
@@ -41,7 +41,7 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 1. Install Flutter and start an Android emulator (or iOS simulator).
 2. Clone this repository:
    ```
-   git clone https://github.com/<username>/mobile-app-final-2024891130.git
+   git clone https://github.com/sfsuzon17/mobile-app-final-2024891130.git
    cd mobile-app-final-2024891130
    ```
 3. Get the packages and run:
