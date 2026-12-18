@@ -102,8 +102,8 @@ class _SearchScreenState extends State<SearchScreen> {
     if (_results.isEmpty) {
       return Center(
         child: Text(
-          'No meals found for "${_controller.text.trim()}".',
-          style: const TextStyle(fontSize: 16),
+          'No meals match "${_controller.text.trim()}"',
+          style: const TextStyle(fontSize: 16, color: Colors.red),
         ),
       );
     }
